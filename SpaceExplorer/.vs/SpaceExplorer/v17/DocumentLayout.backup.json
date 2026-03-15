@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\assets\\c#\\bulletmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|solutionrelative:assets\\c#\\bulletmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|d:\\unity\\projects\\spaceexplorer\\spaceexplorer\\assets\\c#\\endgamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|solutionrelative:assets\\c#\\endgamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|d:\\unity\\projects\\spaceexplorer\\spaceexplorer\\assets\\c#\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|solutionrelative:assets\\c#\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\assets\\c#\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|solutionrelative:assets\\c#\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\assets\\c#\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|solutionrelative:assets\\c#\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\assets\\c#\\asteroidmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|solutionrelative:assets\\c#\\asteroidmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\assets\\c#\\asteroidspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE442E39-CF73-1AAC-8B01-4A5D950776AE}|Assembly-CSharp.csproj|solutionrelative:assets\\c#\\asteroidspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EndGameManager.cs",
+              "DocumentMoniker": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\EndGameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\C#\\EndGameManager.cs",
+              "ToolTip": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\EndGameManager.cs",
+              "RelativeToolTip": "Assets\\C#\\EndGameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:45:06.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\C#\\GameManager.cs",
+              "ToolTip": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\GameManager.cs",
+              "RelativeToolTip": "Assets\\C#\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:45:02.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BulletMove.cs",
+              "DocumentMoniker": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\BulletMove.cs",
+              "RelativeDocumentMoniker": "Assets\\C#\\BulletMove.cs",
+              "ToolTip": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\BulletMove.cs",
+              "RelativeToolTip": "Assets\\C#\\BulletMove.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:32:00.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AsteroidSpawner.cs",
+              "DocumentMoniker": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\AsteroidSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\C#\\AsteroidSpawner.cs",
+              "ToolTip": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\AsteroidSpawner.cs",
+              "RelativeToolTip": "Assets\\C#\\AsteroidSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T11:59:02.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AsteroidMove.cs",
+              "DocumentMoniker": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\AsteroidMove.cs",
+              "RelativeDocumentMoniker": "Assets\\C#\\AsteroidMove.cs",
+              "ToolTip": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\AsteroidMove.cs",
+              "RelativeToolTip": "Assets\\C#\\AsteroidMove.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T11:21:20.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\C#\\PlayerController.cs",
+              "ToolTip": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\C#\\PlayerController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T10:39:23.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\MenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\C#\\MenuManager.cs",
+              "ToolTip": "D:\\Unity\\Projects\\SpaceExplorer\\SpaceExplorer\\Assets\\C#\\MenuManager.cs",
+              "RelativeToolTip": "Assets\\C#\\MenuManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAA9wB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:45:02.565Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
